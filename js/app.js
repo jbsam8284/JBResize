@@ -20,8 +20,8 @@
     return { preset: p.id, mode: p.mode, w: p.w, h: p.h, unit: p.unit, dpi: p.dpi, min: p.min, max: p.max };
   }
   const DEFAULTS = {
-    photo: Object.assign(presetSettings(E.PRESETS[0]), { fmt: 'jpg', bright: 0, pad: false }),
-    signature: Object.assign(presetSettings(E.PRESETS[3]), { fmt: 'jpg', clean: true, strength: 60, ink: 'keep', pad: false })
+    photo: Object.assign(presetSettings(E.PRESETS[0]), { fmt: 'jpg', bright: 0, pad: true }),
+    signature: Object.assign(presetSettings(E.PRESETS[3]), { fmt: 'jpg', clean: true, strength: 60, ink: 'keep', pad: true })
   };
   function loadSettings() {
     const d = JSON.parse(JSON.stringify(DEFAULTS));
